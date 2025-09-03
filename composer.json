@@ -1,0 +1,34 @@
+{
+    "name": "roxoe/sdenizhan-filament-menu-manager",
+    "description": "A custom menu manager plugin for Filament.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "sdenizhan",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "filament/filament": "^3.0",
+        "spatie/laravel-package-tools": "^1.14.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Roxoe\\Sdenizhan\\FilamentMenuManager\\": "src/"
+        },
+        "files": [
+            "src/Support/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Roxoe\\Sdenizhan\\FilamentMenuManager\\FilamentMenuManagerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
